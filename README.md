@@ -127,6 +127,10 @@ This will:
 └─────────────────────────────────────────────────────┘
 ```
 
+## Demo
+
+![Trail Camera Downloader in action](demo.jpg)
+
 ## Output Example
 
 ```

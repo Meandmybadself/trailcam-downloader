@@ -95,6 +95,9 @@ export class VolumeMonitor {
 
       console.log(`💾 Detected volume: ${volumeName}`);
 
+      // Wait for the volume to be fully mounted before querying diskutil
+      await new Promise(resolve => setTimeout(resolve, 2000));
+
       // Check if it's a removable volume
       const isRemovable = await isRemovableVolume(volumePath);
       if (!isRemovable) {
